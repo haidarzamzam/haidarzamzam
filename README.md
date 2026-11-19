@@ -1,25 +1,14 @@
-### Hi, I'm Haidar Zamzam <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="30px">
-#### Welcome to my world 👨🏻‍💻
+### Hi, I'm Haidar Zamzam 👋
 
-I'm mobile developer from Surabaya, Indonesia
-<br />
-| *#MobileDevEnthusiast* | Kotlin 💜  &nbsp; | Flutter 💙 &nbsp; | Writer ✍🏻 &nbsp;
+**Mobile Engineer — Android & Flutter** · Surabaya, Indonesia · 🟢 Open to remote roles
 
-- 🏢 &nbsp; I'm currently working at [Personal](https://www.hai-dev.com)
-- 📖 &nbsp; I'm currently learning [Android Native](https://developer.android.com) and [Flutter](https://flutter.dev)
-- ✍🏻 &nbsp; I'm enjoy sharing my experiences through writing on [Medium](https://haidarzamzam.medium.com).
+I build reliable, user-centered mobile apps for health, fintech, telco and enterprise products.
 
-**Languages**
+- 💼 &nbsp;Mobile Developer at [CISDI](https://cisdi.org), building [PN PRIMA](https://play.google.com/store/apps/details?id=org.cisdi.pnprima)
+- 🎓 &nbsp;Master's student in Information Systems at [ITS](https://www.its.ac.id)
+- 📱 &nbsp;8+ years · 12+ apps shipped · 15+ companies & clients
+- 🎤 &nbsp;Former Android instructor (Bangkit, Phincon Academy) and GDG Surabaya organizer
 
-<code><img height="21" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kotlin/kotlin.png">
-</code> &nbsp; 
-<code><img height="21" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png">
-</code> &nbsp;
+**Tech:** Kotlin · Jetpack Compose · Flutter · Dart · Clean Architecture · CI/CD
 
-<details>
-<summary>📈 My GitHub Stats</summary>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=haidarzamzam&show_icons=true&theme=onedark&line_height=27" alt="Haidar Zamzam github stats" />
-</a>
-</details>
-*This metric is just for fun. Does not indicate my skill level.*
+🌐 [haidev.id](https://haidev.id) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/haidarzamzam) &nbsp;·&nbsp; ✉️ [haidar.zamzam99@gmail.com](mailto:haidar.zamzam99@gmail.com)
